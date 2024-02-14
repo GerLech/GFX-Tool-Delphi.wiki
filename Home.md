@@ -3,3 +3,5 @@
 [Image converter](images)
 
 [Font editor](fonts)
+
+[Pixel editor](pixels)

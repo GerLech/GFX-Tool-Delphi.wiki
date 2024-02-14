@@ -1,3 +1,5 @@
 # Welcome to the GFX-Tool-Delphi wiki!
 
-[Images](images)
+[Image converter](images)
+
+[Font editor](fonts)

@@ -5,3 +5,5 @@
 [Font editor](fonts)
 
 [Pixel editor](pixels)
+
+[Palette Generator](palette)
